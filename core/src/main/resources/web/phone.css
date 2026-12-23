@@ -1,0 +1,77 @@
+body{font-size:18px;position:fixed;left:0;right:0;top:0;bottom:0;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#app{height:100%;max-width:560px;margin:0 auto;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#offline{background:var(--rosso);padding:8px;text-align:center}
+#top{display:flex;align-items:center;padding:8px 12px;min-height:48px}
+#top .dot{width:16px;height:16px;margin-right:8px;flex:none;border:2px solid #fff}
+#top b{font-weight:800;font-size:21px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#top span{font:800 25px Tessere;margin-left:12px;white-space:nowrap}
+#top small{font:600 15px Testo}
+#board{padding:4px 2px;border-top:2px solid var(--oro)}
+#board .cell{flex:0 0 calc(100%/14 - 2px);margin:1px;height:9.6vw;max-height:52px;font-size:8.6vw;line-height:9.9vw}
+@media (min-width:560px){#board .cell{height:52px;font-size:46px;line-height:54px}}
+#board .cell.draft{background:#ffe9a3}
+#board .cell.next{background:var(--oro);box-shadow:inset 0 0 0 2px var(--inchiostro)}
+#category{background:#fff;color:var(--inchiostro);text-align:center;font-weight:800;padding:3px}
+#timebar{display:flex;align-items:center;padding:4px 12px 0;flex:none}
+#timebar div{flex:1;height:7px;background:var(--quinta)}
+#timebar b{font:800 24px/26px Tessere;width:42px;text-align:right}
+#timebar.low b{color:#ffb3aa}
+#timebar i{display:block;height:100%;background:var(--oro);transform-origin:0 0}
+#timebar.low i{background:#ff6b5e}
+#panel{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:14px 12px;display:flex;flex-direction:column;position:relative}
+#tabs{display:flex;background:var(--quinta);flex:none}
+#tabs button{flex:1;padding:14px 4px;font-weight:800;border-top:4px solid transparent}
+#tabs button.sel{border-top-color:var(--oro);background:var(--studio)}
+h1{font:400 13vw/1.05 Insegna;text-shadow:3px 3px 0 var(--inchiostro);margin:3vh 0}
+@media (min-width:560px){h1{font-size:72px}}
+h2{font-weight:800;font-size:26px;line-height:1.15;text-align:center}
+p{line-height:1.35}
+.center{margin:auto;text-align:center}
+.center h2{font:400 36px/1.1 Insegna}
+.center p{margin-top:8px}
+.money{font:800 60px/1 Tessere;color:var(--oro);margin-top:6px}
+.btn{display:block;width:100%;min-height:54px;padding:10px 12px;font-weight:800;font-size:20px;background:var(--quinta);border-bottom:4px solid var(--inchiostro);text-align:center}
+.btn:active{transform:translateY(3px);border-bottom-width:1px}
+.btn.main{background:var(--oro);color:var(--inchiostro);border-bottom-color:#b88900;font-size:24px}
+.btn:disabled{opacity:.42}
+.btn small{display:block;font-size:15px;font-weight:600}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.row{display:flex;margin-top:8px}.row>*{flex:1;margin-left:8px}.row>*:first-child{margin-left:0}
+label{display:block;margin-bottom:6px;font-weight:800}
+input{width:100%;font:800 28px Testo;padding:12px;border:0;color:var(--inchiostro);background:#fff;margin-bottom:12px;-webkit-user-select:text;user-select:text;border-radius:0}
+.err{background:var(--rosso);padding:10px;margin-bottom:12px}
+
+/* mezza ruota da lanciare col dito */
+#flick{position:relative;flex:1;min-height:120px;margin:8px -12px -14px;overflow:hidden;touch-action:none}
+#flick canvas{position:absolute;left:50%;top:26px;width:480px;height:480px;margin-left:-240px}
+#flick:before{content:"";position:absolute;left:50%;top:6px;margin-left:-13px;border:13px solid transparent;border-top:30px solid var(--oro);border-bottom:0;z-index:1}
+#flick:after{content:"Lancia col dito";position:absolute;left:0;right:0;bottom:0;padding:6px;text-align:center;background:var(--studio)}
+
+/* tastiera */
+.keys{margin-top:auto;padding-top:8px}
+.krow{display:flex;justify-content:center;margin:0 -8px 6px}
+.key{flex:0 0 calc(10% - 4px);margin:0 2px;height:52px;background:#fff;color:var(--inchiostro);font:800 28px Tessere;border-bottom:3px solid #9fb0e8}
+.key:active{background:var(--oro)}
+.key:disabled{background:var(--quinta);color:#5f79d6;border-bottom-color:transparent}
+.key.wide{flex-basis:calc(25% - 4px);font:800 17px Testo}
+.vowels .key{flex-basis:18%;height:78px;font-size:46px}
+
+#buzz{margin:auto;width:72vw;max-width:300px;height:72vw;max-height:300px;border-radius:50%;background:var(--rosso);border:10px solid #fff;box-shadow:0 12px 0 #7d1212;font:400 38px Insegna}
+#buzz:active{transform:translateY(9px);box-shadow:0 3px 0 #7d1212}
+.cards{display:flex;margin:auto 0;justify-content:center}
+.card{width:44%;height:220px;margin:0 3%;font:400 90px Insegna;border-width:5px}
+.card.open{font-size:min(5.2vw,25px)}.card.win{font:800 46px Tessere}
+
+.rank{list-style:none}
+.rank li{display:flex;align-items:center;padding:9px 10px;margin-bottom:5px;background:var(--quinta);border-left:12px solid}
+.rank li.me{background:#fff;color:var(--inchiostro)}
+.rank li.away{opacity:.5}
+.rank .n{width:28px;font:800 24px Tessere}
+.rank .name{flex:1;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .m{text-align:right;font:800 25px/1 Tessere}
+.rank small{display:block;font:600 14px Testo}
+.rank .kick{padding:8px 4px 8px 14px;font-size:15px;text-decoration:underline}
+.tools{margin-top:14px}.tools .btn{margin-top:8px}
+.setting{display:flex;align-items:center;margin-bottom:8px}
+.setting span{flex:1}.setting b{width:64px;text-align:center;font:800 27px Tessere}
+.setting button{width:52px;height:48px;background:var(--quinta);font-weight:800;font-size:25px}

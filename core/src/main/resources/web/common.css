@@ -1,0 +1,27 @@
+@font-face{font-family:Insegna;src:url(fonts/shrikhand.woff2) format("woff2")}
+@font-face{font-family:Tessere;font-weight:800;src:url(fonts/sofia-xc-800.woff2) format("woff2")}
+@font-face{font-family:Testo;font-weight:600;src:url(fonts/sofia-c-600.woff2) format("woff2")}
+@font-face{font-family:Testo;font-weight:800;src:url(fonts/sofia-c-800.woff2) format("woff2")}
+:root{--studio:#1b3bb5;--quinta:#122a86;--inchiostro:#0c1a57;--acqua:#1fa58f;--oro:#ffc91f;--rosso:#d92b2b;--bianco:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--studio);color:var(--bianco);font-family:Testo,sans-serif;font-weight:600}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.hide{display:none!important}
+
+/* tabellone, condiviso da TV e telefoni */
+.board{background:var(--inchiostro)}
+.brow{display:flex;justify-content:center}
+.cell{position:relative;background:var(--acqua);font-family:Tessere,sans-serif;font-weight:800;color:var(--inchiostro);text-align:center;overflow:hidden}
+.cell.none{visibility:hidden}
+.cell.on{background:#fff}
+.cell.new{animation:accendi .7s}
+@keyframes accendi{0%,55%{background:var(--oro);color:transparent}100%{background:#fff}}
+@media (prefers-reduced-motion:reduce){.cell.new{animation:none}}
+
+/* carte del mistero */
+.card{display:flex;align-items:center;justify-content:center;background:var(--inchiostro);color:#5ff5e8;border:.12em solid #5ff5e8}
+.card.open{animation:volta .5s}
+.card.win{background:var(--oro);color:var(--inchiostro);border-color:#fff}
+.card.bad{background:#000;color:#fff;border-color:#fff}
+.card.other{opacity:.4}
+@keyframes volta{from{transform:scaleX(0)}to{transform:none}}

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Tv" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/studio</item>
+    </style>
+    <color name="studio">#1B3BB5</color>
+</resources>

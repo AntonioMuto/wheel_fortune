@@ -1,0 +1,188 @@
+# Definizione|Frase
+# Il tabellone ha 4 righe da 12, 14, 14 e 12 caselle: nessuna parola oltre 14 lettere.
+Proverbio|A buon intenditor poche parole
+Proverbio|Il diavolo fa le pentole ma non i coperchi
+Proverbio|La gatta frettolosa fece i gattini ciechi
+Proverbio|Chi di spada ferisce di spada perisce
+Proverbio|Tra il dire e il fare c'è di mezzo il mare
+Proverbio|Quando il gatto non c'è i topi ballano
+Proverbio|Meglio un uovo oggi che una gallina domani
+Proverbio|Chi va con lo zoppo impara a zoppicare
+Proverbio|La lingua batte dove il dente duole
+Proverbio|Non dire gatto se non ce l'hai nel sacco
+Proverbio|Chi è causa del suo mal pianga se stesso
+Proverbio|La superbia andò a cavallo e tornò a piedi
+Proverbio|Una rondine non fa primavera
+Proverbio|Chi rompe paga e i cocci sono suoi
+Proverbio|L'ospite è come il pesce, dopo tre giorni puzza
+Proverbio|Passata la festa gabbato lo santo
+Proverbio|Non svegliare il can che dorme
+Proverbio|Il bue che dice cornuto all'asino
+Proverbio|La calma è la virtù dei forti
+Proverbio|A mali estremi, estremi rimedi
+Proverbio|Lontano dagli occhi, lontano dal cuore
+Proverbio|Chi ben comincia è a metà dell'opera
+Proverbio|Del senno di poi son piene le fosse
+Proverbio|Chi nasce tondo non può morire quadrato
+Proverbio|Fidarsi è bene, non fidarsi è meglio
+Proverbio|Paese che vai usanza che trovi
+Proverbio|Il medico pietoso fa la piaga purulenta
+Proverbio|Ambasciator non porta pena
+Modo di dire|Fare i conti senza l'oste
+Modo di dire|Cavare le castagne dal fuoco
+Modo di dire|Menare il can per l'aia
+Modo di dire|Dare un colpo al cerchio e uno alla botte
+Modo di dire|Chiudere la stalla quando i buoi sono scappati
+Modo di dire|Avere la botte piena e la moglie ubriaca
+Modo di dire|Fare il passo più lungo della gamba
+Modo di dire|Nascondere la polvere sotto il tappeto
+Modo di dire|Lasciare il certo per l'incerto
+Modo di dire|Levarsi un sassolino dalla scarpa
+Modo di dire|Gettare il bambino con l'acqua sporca
+Modo di dire|Trovarsi tra l'incudine e il martello
+Modo di dire|Prendere il toro per le corna
+Modo di dire|Arrampicarsi sugli specchi
+Modo di dire|Darsi la zappa sui piedi
+Modo di dire|Cadere dalla padella nella brace
+Modo di dire|Fare orecchie da mercante
+Verso celebre|Nel mezzo del cammin di nostra vita
+Verso celebre|Lasciate ogne speranza, voi ch'intrate
+Verso celebre|Sempre caro mi fu quest'ermo colle
+Verso celebre|Amor, ch'a nullo amato amar perdona
+Verso celebre|E quindi uscimmo a riveder le stelle
+Verso celebre|Fatti non foste a viver come bruti
+Verso celebre|La nebbia a gl'irti colli piovigginando sale
+Verso celebre|Si sta come d'autunno sugli alberi le foglie
+Verso celebre|Meriggiare pallido e assorto
+Verso celebre|Forse perché della fatal quiete
+Verso celebre|L'albero a cui tendevi la pargoletta mano
+Dai Promessi Sposi|Questo matrimonio non s'ha da fare
+Dai Promessi Sposi|Addio, monti sorgenti dall'acque
+Frase celebre|Fatta l'Italia, bisogna fare gli italiani
+Frase celebre|Essere o non essere, questo è il problema
+Frase celebre|La bellezza salverà il mondo
+Frase celebre|Il fine giustifica i mezzi
+Frase celebre|Datemi una leva e solleverò il mondo
+Frase celebre|L'uomo è misura di tutte le cose
+Frase celebre|Un piccolo passo per un uomo
+Detto latino|Errare humanum est, perseverare diabolicum
+Detto latino|Mens sana in corpore sano
+Detto latino|Verba volant, scripta manent
+Detto latino|Si vis pacem, para bellum
+Detto latino|Tu quoque, Brute, fili mi
+Film italiano|Il giardino dei Finzi Contini
+Film italiano|Pane, amore e fantasia
+Film italiano|Una giornata particolare
+Film italiano|Matrimonio all'italiana
+Film italiano|Le conseguenze dell'amore
+Film italiano|Così parlò Bellavista
+Film straniero|Il postino suona sempre due volte
+Film straniero|Qualcuno volò sul nido del cuculo
+Film straniero|Se mi lasci ti cancello
+Film straniero|Quattro matrimoni e un funerale
+Film straniero|Il curioso caso di Benjamin Button
+Film straniero|Non è un paese per vecchi
+Film straniero|Il favoloso mondo di Amélie
+Titolo di un libro|Uno, nessuno e centomila
+Titolo di un libro|Se una notte d'inverno un viaggiatore
+Titolo di un libro|Ultime lettere di Jacopo Ortis
+Titolo di un libro|Cronaca di una morte annunciata
+Titolo di un libro|Alla ricerca del tempo perduto
+Titolo di un libro|Il ritratto di Dorian Gray
+Titolo di un libro|Cent'anni di solitudine
+Titolo di un libro|Cristo si è fermato a Eboli
+Titolo di un libro|Quer pasticciaccio brutto de via Merulana
+A teatro|Sei personaggi in cerca d'autore
+A teatro|Sogno di una notte di mezza estate
+A teatro|Il barbiere di Siviglia di Rossini
+A teatro|Morte accidentale di un anarchico
+Aria d'opera|Va, pensiero, sull'ali dorate
+Aria d'opera|La donna è mobile qual piuma al vento
+Aria d'opera|Che gelida manina, se la lasci riscaldar
+Canzone italiana|Quello che le donne non dicono
+Canzone italiana|Una carezza in un pugno
+Canzone italiana|Centro di gravità permanente
+Scienza|La fotosintesi clorofilliana
+Scienza|La tavola periodica degli elementi
+Scienza|La teoria della relatività generale
+Scienza|La deriva dei continenti
+Scienza|Il buco nero al centro della galassia
+Scienza|La selezione naturale secondo Darwin
+Scienza|Il paradosso del gatto di Schrödinger
+Scienza|La velocità della luce nel vuoto
+Scienza|L'aurora boreale nel cielo artico
+Scienza|Il gruppo sanguigno zero negativo
+Matematica|Il triangolo isoscele e il triangolo scaleno
+Matematica|La radice quadrata di un numero negativo
+Matematica|La somma dei quadrati costruiti sui cateti
+Evento storico|La caduta dell'Impero Romano d'Occidente
+Evento storico|La spedizione dei Mille in Sicilia
+Evento storico|La scoperta della tomba di Tutankhamon
+Evento storico|L'assassinio di Giulio Cesare alle Idi di marzo
+Evento storico|Le guerre puniche tra Roma e Cartagine
+Evento storico|La presa della Bastiglia a Parigi
+Evento storico|La caduta del muro di Berlino
+Evento storico|La congiura dei Pazzi a Firenze
+Evento storico|La battaglia navale di Lepanto
+Evento storico|L'eruzione del Vesuvio a Pompei
+Opera d'arte|La nascita di Venere di Botticelli
+Opera d'arte|La scuola di Atene di Raffaello
+Opera d'arte|L'ultima cena di Leonardo da Vinci
+Opera d'arte|Il giudizio universale di Michelangelo
+Opera d'arte|La ragazza con l'orecchino di perla
+Opera d'arte|La persistenza della memoria
+Opera d'arte|Notte stellata sul Rodano
+Opera d'arte|La vocazione di San Matteo
+Mitologia|Il cavallo di Troia e l'astuzia di Ulisse
+Mitologia|Le dodici fatiche di Ercole
+Mitologia|Il filo di Arianna nel labirinto
+Mitologia|Orfeo che scende negli inferi per Euridice
+Mitologia|Il volo di Icaro troppo vicino al sole
+Mitologia|La tela di Penelope disfatta ogni notte
+Mitologia|Il vaso di Pandora pieno di mali
+Mitologia|Romolo e Remo allattati dalla lupa
+Geografia|L'arcipelago della Maddalena in Sardegna
+Geografia|Lo stretto di Gibilterra tra due continenti
+Geografia|Il passo dello Stelvio tra i tornanti
+Geografia|La laguna di Venezia con l'acqua alta
+Geografia|Il promontorio del Gargano in Puglia
+Geografia|L'isola di Pasqua e le sue statue giganti
+Geografia|La barriera corallina australiana
+Geografia|Il cammino di Santiago di Compostela
+Geografia|La catena montuosa degli Appennini
+In cucina|Risotto allo zafferano con ossobuco
+In cucina|Insalata di polpo con patate e prezzemolo
+In cucina|Maccheroni alla chitarra con ragù d'agnello
+In cucina|Cappelletti in brodo di cappone
+In cucina|Mozzarella in carrozza con le acciughe
+In cucina|Peperoni ripieni di tonno e capperi
+In cucina|Strozzapreti con salsiccia e friarielli
+In cucina|Crostata con marmellata di albicocche
+In cucina|Cacciucco alla livornese con pane abbrustolito
+In cucina|Zabaione caldo con biscotti savoiardi
+Scioglilingua|Trentatré trentini entrarono a Trento
+Scioglilingua|Sopra la panca la capra campa
+Scioglilingua|Tre tigri contro tre tigri
+Scioglilingua|Apelle, figlio di Apollo
+Vita quotidiana|Aggiornare la password dimenticata
+Vita quotidiana|La riunione di condominio finisce in lite
+Vita quotidiana|Compilare la dichiarazione dei redditi
+Vita quotidiana|Cercare parcheggio nell'ora di punta
+Vita quotidiana|Montare un mobile senza le istruzioni
+Vita quotidiana|La batteria del telefono è quasi scarica
+Vita quotidiana|Dimenticare l'ombrello sull'autobus
+Vita quotidiana|Prenotare una visita specialistica
+Vita quotidiana|La garanzia è scaduta proprio ieri
+Vita quotidiana|Rimandare la dieta a lunedì prossimo
+Vita quotidiana|Il vicino che trapana all'alba di sabato
+Sport|Il rigore parato all'ultimo minuto
+Sport|La maglia rosa del giro d'Italia
+Sport|Una rovesciata spettacolare in area
+Sport|La staffetta quattro per cento metri
+Sport|Arbitro, ma era fuorigioco netto!
+Mestiere|Restauratore di mobili antichi
+Mestiere|Controllore del traffico aereo
+Mestiere|Interprete della lingua dei segni
+Mestiere|Amministratore di condominio
+Mestiere|Sommozzatore dei vigili del fuoco
+Mestiere|Accordatore di pianoforti a coda

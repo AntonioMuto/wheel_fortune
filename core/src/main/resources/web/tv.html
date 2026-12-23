@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>La Ruota della Fortuna</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="tv.css"></head>
+<body>
+<main id="stage" class="lobby">
+  <div id="wheelbox"><canvas id="wheel"></canvas><div id="hub"></div><div id="pointer"></div></div>
+
+  <section id="lobby">
+    <h1>La Ruota<br>della Fortuna</h1>
+    <div id="join"><img id="qr" style="visibility:hidden" alt="Codice QR per entrare"><div>
+      <p class="big">Inquadra il codice con il telefono</p>
+      <p>Il telefono deve essere sulla stessa rete Wi-Fi della TV. In alternativa apri il browser e scrivi</p>
+      <p id="url"></p></div></div>
+    <div id="setup"></div>
+  </section>
+
+  <section id="game">
+    <header><div id="status"></div><div id="round"></div></header>
+    <div id="timebar"><div><i></i></div><b></b></div>
+    <div id="boardwrap"><div id="board" class="board"></div><div id="category"></div></div>
+    <div id="notice"><b></b><span></span></div>
+    <div id="side"></div>
+  </section>
+
+  <div id="players"></div>
+  <section id="cards"></section>
+  <section id="cover"></section>
+  <section id="menu" class="hide"></section>
+  <div id="offline" class="hide">Collegamento al gioco in corso…</div>
+</main>
+<script src="common.js"></script><script src="tv.js"></script>
+</body></html>

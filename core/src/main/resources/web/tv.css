@@ -1,0 +1,115 @@
+/* 1rem = 1/16 della larghezza dello schermo; il palco è sempre 16x9 */
+body{font-size:.3rem}
+#stage{position:absolute;left:50%;top:50%;width:16rem;height:9rem;margin:-4.5rem 0 0 -8rem;overflow:hidden;background:var(--studio)}
+#stage>section{position:absolute;left:0;top:0;width:100%;height:100%}
+.lobby #game,#stage:not(.lobby) #lobby{display:none}
+
+/* ruota: disegnata grande, rimpicciolita a riposo */
+#wheelbox{position:absolute;left:3.8rem;top:.4rem;width:8.4rem;height:8.4rem;transform:translate(5.1rem,-.75rem) scale(.6);transition:transform .6s cubic-bezier(.3,0,.2,1);z-index:3}
+#wheel{width:100%;height:100%;display:block;will-change:transform}
+#pointer{position:absolute;left:50%;top:-.42rem;margin-left:-.3rem;width:0;height:0;border:.3rem solid transparent;border-top:.75rem solid var(--oro);border-bottom:0;transform-origin:50% 0;filter:drop-shadow(0 .05rem 0 #0c1a57)}
+#hub{position:absolute;left:35%;top:35%;width:30%;height:30%;display:flex;align-items:center;justify-content:center;font:800 1rem Tessere;text-align:center}
+#hub.mid{font-size:.85rem}
+#hub.word{font-size:.56rem}
+.spin #wheelbox{transform:none}
+.spin #game,.spin #players{opacity:.18}
+#game,#players{transition:opacity .4s}
+.lobby #wheelbox{transform:translate(6.1rem,-.1rem) scale(1.08)}
+.lobby #pointer,.nowheel #wheelbox{display:none}
+
+/* sala d'attesa */
+#lobby{padding:.55rem .7rem;z-index:4}
+h1{font:400 1.22rem/1.04 Insegna;text-shadow:.05rem .05rem 0 var(--inchiostro)}
+#join{display:flex;margin-top:.4rem;width:8.6rem;align-items:center}
+#qr{width:2.9rem;height:2.9rem;background:#fff;margin-right:.4rem;flex:none}
+#join p{line-height:1.25;margin-bottom:.14rem}
+#join .big{font-weight:800;font-size:.46rem;line-height:1.1}
+#url{font:800 .54rem Tessere;color:var(--oro);letter-spacing:.01em}
+#setup{display:flex;margin-top:.35rem;align-items:stretch}
+.opt{background:var(--quinta);padding:.12rem .25rem;margin-right:.18rem;border:.05rem solid transparent;min-width:1.7rem}
+.opt small{display:block;font-size:.23rem}
+.opt b{font:800 .42rem Tessere}
+.opt.go{background:var(--oro);color:var(--inchiostro);display:flex;align-items:center}
+.opt.go.off{background:var(--quinta);color:#b9c6f5}
+.opt.go b{font:800 .4rem Testo}
+.focus{border-color:#fff!important;box-shadow:0 0 0 .05rem var(--inchiostro)}
+
+/* gioco */
+header{position:absolute;left:.6rem;right:.6rem;top:.38rem;display:flex;justify-content:space-between;align-items:baseline}
+#status{font-weight:800;font-size:.52rem;max-width:10rem;white-space:nowrap}
+#round{font-size:.34rem}
+#timebar{position:absolute;left:.6rem;top:.97rem;width:9.94rem;height:.4rem;display:flex;align-items:center}
+#timebar div{flex:1;height:.12rem;background:var(--quinta)}
+#timebar b{font:800 .46rem/.4rem Tessere;width:.62rem;text-align:right}
+#timebar.low b{color:#ffb3aa}
+#timebar i{display:block;height:100%;background:var(--oro);transform-origin:0 0}
+#timebar.low i{background:#ff6b5e}
+#boardwrap{position:absolute;left:.6rem;top:1.4rem;width:9.94rem;transform-origin:0 0;transition:transform .5s}
+#board{padding:.1rem;border:.06rem solid var(--oro)}
+#board .cell{width:.63rem;height:.94rem;margin:.03rem;font-size:.86rem;line-height:.98rem}
+#category{background:#fff;color:var(--inchiostro);font-weight:800;font-size:.42rem;text-align:center;padding:.06rem 0 .08rem}
+#notice{position:absolute;left:.6rem;top:6.24rem;width:9.94rem;height:.95rem;padding:0 .3rem;background:var(--rosso);display:none;align-items:center;justify-content:space-between;white-space:nowrap;z-index:4}
+#notice.show{display:flex}
+#notice b{font:400 .56rem Insegna}
+#notice>span{font-size:.36rem;overflow:hidden;text-overflow:ellipsis;margin-left:.3rem}
+#notice.good{background:#0f7a4f}#notice.bankrupt{background:#000}#notice.pass{background:#fff;color:var(--inchiostro)}#notice.info{background:var(--quinta)}
+#side{position:absolute;right:.5rem;top:1.4rem;width:4.6rem;text-align:center;display:none}
+.nowheel #side{display:block}
+.nowheel.fast #side{display:none}
+#side p{font-size:.36rem;margin-top:.2rem}
+#side h2{font:400 .95rem/1.05 Insegna;margin:.5rem 0 .1rem;word-wrap:break-word}
+#side .money{font:800 1.15rem Tessere;color:var(--oro)}
+.fast #boardwrap{transform:translate(1.33rem,0) scale(1.22)}
+.fast #timebar{width:14.8rem}
+.fast #notice{left:1.93rem;width:12.13rem;top:6.58rem;z-index:6}
+
+/* leggii dei concorrenti */
+#players{position:absolute;left:.5rem;right:.5rem;bottom:0;height:1.62rem;display:flex;justify-content:center;align-items:flex-end;z-index:2}
+.lobby #players{justify-content:flex-start;left:.7rem;right:.4rem}
+.desk{flex:1 1 0;max-width:2.3rem;height:1.3rem;margin:0 .06rem;padding:.08rem .1rem 0;text-align:center;overflow:hidden;white-space:nowrap;border-top:.08rem solid rgba(255,255,255,.55);transition:height .3s}
+.desk b{display:block;font-weight:800;font-size:.33rem;text-overflow:ellipsis;overflow:hidden}
+.desk .tot{font:800 .46rem/1.05 Tessere}
+.desk .rnd{font-size:.24rem;height:.3rem}
+.desk.cur{height:1.62rem;border-top-color:var(--oro);border-top-width:.14rem}
+.desk.away{opacity:.4}.desk.locked{filter:grayscale(.85)}
+.lobby .desk{height:.85rem}.lobby .desk .tot,.lobby .desk .rnd{display:none}
+.lobby .desk b{font-size:.38rem;line-height:.6rem}
+
+/* carte del mistero */
+#cards{display:none;background:var(--studio);z-index:7;flex-direction:column;align-items:center;justify-content:center}
+#cards.show{display:flex}
+#cards h2{font:400 .95rem Insegna;text-shadow:.05rem .05rem 0 var(--inchiostro)}
+#cards p{font-size:.4rem;margin:.1rem 0 .4rem}
+.cards{display:flex;justify-content:center}
+#cards .card{width:3.3rem;height:4.5rem;margin:0 .35rem;font:400 2.4rem Insegna}
+#cards .card.open{font-size:.5rem}#cards .card.win{font:800 1.15rem Tessere}
+#cardtime{font:800 .6rem Tessere;height:.7rem;margin-top:.2rem}
+
+/* schermate piene */
+#cover{display:none;background:var(--studio);z-index:8;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#cover.show{display:flex}
+#cover.veloce{background:#c42a78}
+#cover h2{font:400 1.7rem/1.1 Insegna;text-shadow:.06rem .06rem 0 var(--inchiostro)}
+#cover .cat{font-size:.5rem;margin-top:.15rem}
+#cover .def{font-weight:800;font-size:.8rem;background:#fff;color:var(--inchiostro);padding:.05rem .4rem .1rem;margin-top:.15rem}
+#cover .who{font-size:.46rem;margin-top:.4rem}
+#cover table{border-collapse:collapse;font-size:.42rem;margin-top:.25rem;min-width:7.5rem}
+#cover td{padding:.05rem .25rem;text-align:left}
+#cover td:last-child{text-align:right;font:800 .5rem Tessere}
+#cover.small table{font-size:.32rem}#cover.small td{padding:.01rem .25rem}#cover.small td:last-child{font-size:.36rem}
+#cover tr{border-bottom:.02rem solid rgba(255,255,255,.35)}
+#cover .dot{display:inline-block;width:.26rem;height:.26rem;margin-right:.15rem}
+.hint{font-size:.32rem;margin-top:.35rem}
+#menu{background:rgba(12,26,87,.86);z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#menu h2{font:400 1.1rem Insegna;margin-bottom:.35rem}
+#menu .opt{width:7rem;margin:.07rem;text-align:center;font-size:.4rem;padding:.16rem}
+#offline{position:absolute;left:0;right:0;top:0;background:var(--rosso);text-align:center;padding:.1rem;z-index:10}
+
+/* da 8 giocatori in su i leggii si stringono */
+.crowd .desk{margin:0 .03rem;padding:.08rem .03rem 0}
+.crowd .desk b{font-size:.235rem}.crowd .desk .tot{font-size:.36rem}.crowd .desk .rnd{font-size:.21rem}
+.crowd.lobby .desk b{font-size:.235rem}
+.lobby #players{z-index:5}
+#cover.small h2{font-size:.95rem}
+#notice>span{white-space:normal;text-align:right;line-height:1.1}
+#notice.long>span{font-size:.27rem}
