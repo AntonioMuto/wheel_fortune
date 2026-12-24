@@ -261,6 +261,14 @@ class EngineTest {
         for (k in listOf("bancarotta", "nolettera", "passa", "timeout", "vittoria")) assertTrue(k, names.contains(k + "_", true))
     }
 
+    @Test fun `la voce si cambia anche in pausa ma il resto no`() {
+        val e = game(normal = 3); e.until(Phase.CHOOSE); e.manage(msg("pause"))
+        e.manage(msg("settings", "voice" to false, "normal" to 9))
+        val s = e.state(true, null).getJSONObject("settings")
+        assertFalse(s.getBoolean("voice")); assertEquals(3, s.getInt("normal")); assertTrue(e.paused)
+        e.manage(msg("settings", "normal" to 9)); assertFalse(e.voice)
+    }
+
     @Test fun `partite casuali complete non si bloccano mai`() {
         for (seed in 1L..150L) {
             val r = Random(seed)

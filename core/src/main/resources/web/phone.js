@@ -84,12 +84,17 @@ function setting(name, value, key, cur, step) {
   function b(sign, d) { var m = {}; m[key] = cur + d; var x = h('button', '', sign); x.type = 'button'; x.setAttribute('aria-label', name + ' ' + sign); x.onclick = cmd('settings', m); return x; }
   return h('div', 'setting', undefined, h('span', '', name), b('−', -step), h('b', '', value), b('+', step));
 }
+function voiceButton() {
+  var on = S.settings.voice;
+  return button('Gerry Scotti: ' + (on ? 'sì' : 'no'), '', cmd('settings', { voice: !on }), false, on ? 'La voce commenta gli eventi' : 'Solo effetti sonori');
+}
 function lobbyPanel(p) {
   if (isHost()) {
     var s = S.settings;
     p.appendChild(setting('Manche con la ruota', String(s.normal), 'normal', s.normal, 1));
     p.appendChild(setting('Round veloci', String(s.fast), 'fast', s.fast, 1));
     p.appendChild(setting('Una lettera ogni', String(s.reveal / 1000).replace('.', ',') + ' s', 'reveal', s.reveal, 500));
+    var v = voiceButton(); v.style.marginBottom = '8px'; p.appendChild(v);
     p.appendChild(button('Inizia la partita', 'main', cmd('start')));
   } else p.appendChild(h('h2', '', 'Sei dentro. Tra poco si comincia!'));
   var l = rankList(false); l.style.marginTop = '16px'; p.appendChild(l);
@@ -217,6 +222,7 @@ function rankPanel(p) {
   var t = h('div', 'tools'), running = S.phase !== 'LOBBY' && S.phase !== 'GAME_OVER';
   if (isHost() && running) {
     t.appendChild(button(S.paused ? 'Riprendi la partita' : 'Metti in pausa', '', cmd('pause')));
+    t.appendChild(voiceButton());
     if (S.phase !== 'ROUND_END') t.appendChild(button('Salta questo round', '', function () { if (confirm('Saltare questo round? Nessuno vince.')) send({ t: 'skip' }); }));
     t.appendChild(button('Termina la partita', '', function () { if (confirm('Terminare la partita e andare alla classifica finale?')) send({ t: 'end' }); }));
   }
@@ -250,7 +256,7 @@ function render(force) {
   var p = clear($('panel')); p.scrollTop = 0;
   if (!joined) joinPanel(p);
   else if (tab === 'rank') rankPanel(p);
-  else if (S.paused) { p.appendChild(message('Partita in pausa', '')); if (isHost()) p.appendChild(button('Riprendi la partita', 'main', cmd('pause'))); }
+  else if (S.paused) { p.appendChild(message('Partita in pausa', '')); if (isHost()) { p.appendChild(voiceButton()); var go = button('Riprendi la partita', 'main', cmd('pause')); go.style.marginTop = '8px'; p.appendChild(go); } }
   else playPanel(p);
 }
 

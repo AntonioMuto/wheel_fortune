@@ -56,6 +56,10 @@ class Engine(
     var revealMs = 2500
         private set
 
+    /** Voce di Gerry Scotti durante gli eventi. */
+    var voice = true
+        private set
+
     var board: Board? = null
         private set
     var currentId: Int? = null
@@ -182,11 +186,14 @@ class Engine(
     fun manage(msg: JSONObject) {
         when (msg.optString("t")) {
             "start" -> if (phase == Phase.LOBBY && players.isNotEmpty()) start()
-            "settings" -> if (phase == Phase.LOBBY) {
+            "settings" -> {
+                // La voce si può cambiare sempre, il resto solo prima di iniziare.
+                voice = msg.optBoolean("voice", voice)
+                dirty = true
+                if (phase != Phase.LOBBY) return
                 normalRounds = msg.optInt("normal", normalRounds).coerceIn(1, 10)
                 fastRounds = msg.optInt("fast", fastRounds).coerceIn(0, 10)
                 revealMs = msg.optInt("reveal", revealMs).coerceIn(1000, 6000)
-                dirty = true
             }
             "pause" -> if (phase != Phase.LOBBY && phase != Phase.GAME_OVER) setPaused(!paused)
             "next" -> if (phase == Phase.ROUND_END && !paused) nextRound()
@@ -515,7 +522,7 @@ class Engine(
         if (phase == Phase.CARD_SHOWN) o.put("picked", cardPicked).put("bankruptCard", bankruptCard)
         if (awayLeft > 0) o.put("away", awayLeft).put("awayTotal", AWAY_MS)
         o.put("current", currentId ?: 0).put("host", host?.id ?: 0).put("me", playerId ?: 0)
-        o.put("settings", JSONObject().put("normal", normalRounds).put("fast", fastRounds).put("reveal", revealMs))
+        o.put("settings", JSONObject().put("normal", normalRounds).put("fast", fastRounds).put("reveal", revealMs).put("voice", voice))
         board?.let {
             o.put("category", it.puzzle.category)
             o.put("rows", JSONArray(it.encode()))

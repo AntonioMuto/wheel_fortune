@@ -44,7 +44,7 @@ function voice(kind, fallback) {
   var list = (clips[kind] || []).filter(function (a, i, all) { return all.length < 2 || a !== lastClip[kind]; });
   if (playing) playing.pause();
   playing = null;
-  if (!list.length) return fallback();
+  if (!list.length || !S.settings.voice) return fallback();
   var a = lastClip[kind] = playing = list[Math.floor(Math.random() * list.length)];
   a.currentTime = 0;
   var p = a.play();
@@ -136,17 +136,24 @@ function change(name, d, min, max) {
   m[name] = S.settings[name] = Math.max(min, Math.min(max, S.settings[name] + d));
   send(m); render();
 }
+function toggleVoice() {
+  S.settings.voice = !S.settings.voice;
+  if (!S.settings.voice && playing) playing.pause();
+  send({ t: 'settings', voice: S.settings.voice }); render();
+}
 function options(s) {
   return [
     { id: 'start', go: true, off: !s.players.length, label: s.players.length ? 'Inizia la partita' : 'In attesa di giocatori', act: function () { send({ t: 'start' }); } },
     { id: 'normal', name: 'Manche', label: '‹ ' + s.settings.normal + ' ›', step: function (d) { change('normal', d, 1, 10); } },
     { id: 'fast', name: 'Round veloci', label: '‹ ' + s.settings.fast + ' ›', step: function (d) { change('fast', d, 0, 10); } },
-    { id: 'reveal', name: 'Una lettera ogni', label: '‹ ' + String(s.settings.reveal / 1000).replace('.', ',') + ' s ›', step: function (d) { change('reveal', d * 500, 1000, 6000); } }
+    { id: 'reveal', name: 'Una lettera ogni', label: '‹ ' + String(s.settings.reveal / 1000).replace('.', ',') + ' s ›', step: function (d) { change('reveal', d * 500, 1000, 6000); } },
+    { id: 'voice', name: 'Gerry Scotti', label: s.settings.voice ? '‹ Sì ›' : '‹ No ›', step: toggleVoice }
   ];
 }
 function menuItems() {
   var over = !S || S.phase === 'LOBBY' || S.phase === 'GAME_OVER', a = [];
   a.push({ id: 'resume', label: over ? 'Torna al gioco' : 'Riprendi la partita', act: closeMenu });
+  if (S && S.phase !== 'LOBBY') a.push({ id: 'voice', label: 'Gerry Scotti: ' + (S.settings.voice ? 'sì' : 'no'), act: toggleVoice });
   if (!over && S.phase !== 'ROUND_END') a.push({ id: 'skip', label: 'Salta questo round', act: function () { send({ t: 'skip' }); menuOpen = false; } });
   if (!over) a.push({ id: 'end', label: 'Termina e vai alla classifica finale', act: function () { send({ t: 'end' }); menuOpen = false; } });
   if (window.RuotaTv) a.push({ id: 'exit', label: 'Esci dall’app', act: function () { RuotaTv.exit(); } });
@@ -278,6 +285,7 @@ function render() {
 
 function update(s) {
   var old = S; S = s; receivedAt = Date.now();
+  if (!s.settings.voice && playing) { playing.pause(); playing = null; }
   if (s.paused === false && old && old.paused) menuOpen = false;
   var m = s.wheel.move;
   if (s.phase !== 'LOBBY') {

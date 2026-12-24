@@ -17,6 +17,8 @@ L'APK è firmato con la chiave di debug del PC: va bene per uso privato, non per
 2. Inizia la partita dal telecomando oppure dal telefono di chi è entrato per primo.
 3. Telecomando: OK continua, Indietro apre il menu (pausa, salta, termina, esci).
 
+La voce di Gerry Scotti si accende o spegne prima di iniziare e dal menu di pausa, su TV e sul telefono di chi gestisce.
+
 ## Regole
 
 - 5 manche con la ruota e 5 round veloci alternati (numeri modificabili prima di iniziare).
